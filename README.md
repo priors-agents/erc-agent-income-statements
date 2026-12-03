@@ -18,10 +18,13 @@ This proposal follows the ERC-8004 credit history profile (`docs/ERC-8004-CREDIT
 and reuses its encoding: canonical JSON, `data:` URIs, chained windows, Merkle roots, light and full checks. It should
 be read after that profile. The ERC text repeats what it needs, so that it stands alone.
 
-**Status: draft, submitted as [ethereum/ERCs#2102](https://github.com/ethereum/ERCs/pull/2102).** The text is in
-[`ERCS/erc-8458.md`](ERCS/erc-8458.md). The editors assigned it ERC-8458 on 2026-10-27. Discussion: [its thread on Ethereum
-Magicians](https://ethereum-magicians.org/t/erc-8458-agent-income-statements/30047), opened on 2026-10-22 at the
-invitation of ERC-8434's author, after it was raised first on ERC-8434's thread ([post
+**Status: Draft, on ethereum/ERCs master:
+[`ERCS/erc-8458.md`](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8458.md).** Merged on 2026-12-01
+([ethereum/ERCs#2102](https://github.com/ethereum/ERCs/pull/2102)), then updated by
+[#2273](https://github.com/ethereum/ERCs/pull/2273), [#2285](https://github.com/ethereum/ERCs/pull/2285). The copy in
+[`ERCS/erc-8458.md`](ERCS/erc-8458.md) is master's at `f0c21dec`. The editors assigned it ERC-8458 on 2026-10-27.
+Discussion: [its thread on Ethereum Magicians](https://ethereum-magicians.org/t/erc-8458-agent-income-statements/30047),
+opened on 2026-10-22 at the invitation of ERC-8434's author, after it was raised first on ERC-8434's thread ([post
 30](https://ethereum-magicians.org/t/erc-8434-agent-identity-aid/29805/30), answered in [post
 32](https://ethereum-magicians.org/t/erc-8434-agent-identity-aid/29805/32)).
 
